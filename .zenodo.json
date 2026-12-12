@@ -1,0 +1,27 @@
+{
+  "title": "IEEE-754 Binary32 (FP32) Trigonometric Zero-NOT Boolean Circuits (sinPi, cosPi, and Full-Range Payne-Hanek sin, cos \u2014 Exhaustively Proven <= 1 ULP on All 2^32 Inputs)",
+  "upload_type": "software",
+  "description": "Eight verified zero-NOT {AND, XOR, XNOR} Boolean circuits for IEEE-754 binary32 (FP32) sinPi, cosPi, and full-range radian sin and cos (with exact 84-bit Payne-Hanek 1/pi reduction covering [-3.4e38, +3.4e38]). sinPi and cosPi improve on encryptogroup/ABY (Demmler et al., ACM CCS 2015) across non-linear AND count (1.34x-1.86x fewer), AND-depth (1.41x-1.60x shallower), gate depth, and worst-case ULP accuracy. Every circuit is exhaustively proven <= 1 ULP across all 2^32 = 4,294,967,296 float32 inputs (34,359,738,368 total circuit evaluations) via the bundled C/OpenMP verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP32",
+    "trigonometric functions",
+    "sin",
+    "cos",
+    "sinPi",
+    "cosPi",
+    "Payne-Hanek",
+    "Boolean circuits",
+    "secure multi-party computation",
+    "garbled circuits",
+    "AND-depth",
+    "exhaustive verification"
+  ]
+}
